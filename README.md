@@ -14,7 +14,7 @@ Py & Furious: AlphaBot Drift is an educational project designed to develop speci
 ### What we did
 On the first day of the project, we tried to understand how the ./lib/AlphaBot.py library - which our professors gave us — worked. To do this, we wrote a program that made the AlphaBot move in such a way as to form a square (./quadrato/quadrato.py). We also wrote a client-server application designed to move the robot based on the direction specified by the client (computer): "avanti", "indietro", "destra" or "sinistra" (./simple_move/Client.py - ./simple_move/Server.py).
 
-On the second day, we replaced the handwritten commands with keyboard keys (./wasd_move/Client_wasd.py - ./wasd_move/Server.py): w (forward), a (left), s (backward), and d (right). To do this, we used the pynput library. We also added speed control using the up (fast) and down (slow) arrow keys - ./wasd_velocity_move/client_wasd_v.py (wasd_velocity_move/server_wasd_v.py).
+On the second day, we replaced the handwritten commands with keyboard keys (./wasd_move/Client_wasd.py - ./wasd_move/Server.py): w (forward), a (left), s (backward), and d (right). To do this, we used the pynput library. We also added speed control using the up (fast) and down (slow) arrow keys (./wasd_velocity_move/client_wasd_v.py - ./wasd_velocity_move/server_wasd_v.py).
 
 On the third day, we worked on the sensors. We used sensors that detect whether there are any obstacles in the Alphabot’s path so that if the robot detects an obstacle, it stops (./sensor/client_sensor.py - ./sensor/server_sensor.py). That same day, we started thinking about how to add a login feature to access the Alphabot.
 
